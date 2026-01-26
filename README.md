@@ -15,6 +15,12 @@ The application features a user-friendly web interface built with **Streamlit**,
 - **Language:** Python 3.8+
 - **Model:** Legal-BERT (Hugging Face Transformers)
 - **Interface:** Streamlit
+## Screenshots
+<img width="1519" height="829" alt="Screenshot 2026-01-18 193708" src="https://github.com/user-attachments/assets/246a9fb4-3ac1-4b6e-b6d4-ca38e055d85e" />
+
+<img width="1497" height="838" alt="Screenshot 2025-11-04 213839" src="https://github.com/user-attachments/assets/32b4e14e-405e-45b3-88c7-36a9cda693cc" />
+
+<img width="1496" height="716" alt="Screenshot 2025-11-04 213812" src="https://github.com/user-attachments/assets/f481267a-2723-412a-a84b-8747f77f083a" />
 
 ## 🚀 How to Run Locally
 
