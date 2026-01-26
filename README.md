@@ -16,11 +16,17 @@ The application features a user-friendly web interface built with **Streamlit**,
 - **Model:** Legal-BERT (Hugging Face Transformers)
 - **Interface:** Streamlit
 ## Screenshots
-<img width="1519" height="829" alt="Screenshot 2026-01-18 193708" src="https://github.com/user-attachments/assets/246a9fb4-3ac1-4b6e-b6d4-ca38e055d85e" />
+**#Legal NER UI**
+<img width="1903" height="910" alt="Screenshot 2025-09-25 163459" src="https://github.com/user-attachments/assets/2f07ddd6-56bd-467c-9dee-5558b7f147a4" /> 
+**#Document Summary**
+<img width="1797" height="671" alt="Screenshot 2025-09-25 163530" src="https://github.com/user-attachments/assets/0a59e6bb-131c-4c28-9b58-276c327d1275" /> 
+**#Higlighted TEXT ENTITIES**
+<img width="1495" height="816" alt="Screenshot 2025-11-03 105656" src="https://github.com/user-attachments/assets/5841fb2e-18fb-4d96-a67b-cd084c35e2c2" />
+**#Entity Table**
+<img width="1815" height="775" alt="Screenshot 2025-09-25 163625" src="https://github.com/user-attachments/assets/94b5fca6-7b70-46aa-a9ed-6cbb4d20c712" />
+**#Stastics**
+<img width="1826" height="833" alt="Screenshot 2025-09-25 163707" src="https://github.com/user-attachments/assets/c89baf03-b02a-448b-a612-7225f3cea11d" />
 
-<img width="1497" height="838" alt="Screenshot 2025-11-04 213839" src="https://github.com/user-attachments/assets/32b4e14e-405e-45b3-88c7-36a9cda693cc" />
-
-<img width="1496" height="716" alt="Screenshot 2025-11-04 213812" src="https://github.com/user-attachments/assets/f481267a-2723-412a-a84b-8747f77f083a" />
 
 ## 🚀 How to Run Locally
 
